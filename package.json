@@ -1,0 +1,31 @@
+{
+  "name": "knowledge-base-screensaver",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Knowledge Base, protector de pantalla para macOS que dibuja tus notas Markdown.",
+  "packageManager": "pnpm@10.24.0",
+  "scripts": {
+    "build:web": "node web/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test \"tests/*.test.ts\"",
+    "verify": "pnpm typecheck && pnpm test && pnpm build:web"
+  },
+  "dependencies": {
+    "3d-force-graph": "1.80.1",
+    "graphology": "0.26.0",
+    "graphology-communities-louvain": "2.0.2",
+    "three": "0.186.1"
+  },
+  "devDependencies": {
+    "@types/node": "25.9.3",
+    "@types/three": "0.186.0",
+    "esbuild": "0.28.1",
+    "tsx": "4.23.15",
+    "typescript": "6.0.3"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  }
+}

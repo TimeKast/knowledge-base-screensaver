@@ -39,3 +39,7 @@ Por cada archivo `.md`: el nombre, el título, los enlaces (`[[nota]]`, `[[nota|
 ---
 
 **English** — A macOS screensaver that turns your Markdown notes (Obsidian vault, personal wiki with `[[links]]`) into three living scenes. Install with the command above (macOS 14+), then pick your notes folder in System Settings → Screen Saver → Knowledge Base → Options…. It updates itself daily (SHA256-verified). Everything stays on your Mac.
+
+## Código fuente
+
+El código del protector vive en este repo. Cómo compilarlo, probarlo y publicar una versión: [DEVELOPMENT.md](DEVELOPMENT.md).
